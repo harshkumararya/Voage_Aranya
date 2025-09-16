@@ -89,44 +89,60 @@ class _MyLoginState extends State<MyLogin> {
                   style: TextStyle(fontSize: 20, color: Colors.black),
                 ),
               ),
-              SizedBox(height: 30,),
+              SizedBox(height: 30),
               SizedBox(
                 width: double.infinity,
                 child: ElevatedButton(
                   onPressed: () {},
-                  style: ElevatedButton.styleFrom(backgroundColor: Colors.lightGreen),
-                  child: Text('Sign In'),
+                  style: ElevatedButton.styleFrom(
+                    backgroundColor: Color(0xFF009688),
+                    padding: EdgeInsets.all(20),
+                  ),
+                  child: Text('Sign In', style: TextStyle(fontSize: 20)),
                 ),
               ),
-              SizedBox(height: 30,),
-              Text('Or Sign in With',style: TextStyle(
-                fontSize: 20,
+              SizedBox(height: 30),
+
+              Text(
+                'Or Sign in With',
+                style: TextStyle(fontSize: 20, color: Colors.black),
+              ),
+              SizedBox(height: 10),
+
+              Divider(
                 color: Colors.black,
-              ),),
-              SizedBox(height: 30,),
+                thickness: 2,
+                indent: 20,
+                endIndent: 20,
+              ),
+              SizedBox(height: 20),
 
               Row(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
                   Expanded(
                     child: ElevatedButton(
-                    onPressed: () {},
-                    style: ElevatedButton.styleFrom(backgroundColor: Colors.lightGreen),
-                    child: Text('Google'),
-                                    ),
+                      onPressed: () {},
+                      style: ElevatedButton.styleFrom(
+                        backgroundColor: Color(0xFFDB4437),
+                        padding: EdgeInsets.all(10)
+                      ),
+                      child: Text('Google',style: TextStyle(fontSize: 20,color: Colors.white),),
+                    ),
                   ),
-                SizedBox(width: 20,),
-                Expanded(
-                  child: ElevatedButton(
-                    onPressed: () {},
-                    style: ElevatedButton.styleFrom(backgroundColor: Colors.lightGreen),
-                    child: Text('Facebook'),
+                  SizedBox(width: 20),
+                  Expanded(
+                    child: ElevatedButton(
+                      onPressed: () {},
+                      style: ElevatedButton.styleFrom(
+                        backgroundColor: const Color(0xFF476EAE),
+                        padding: EdgeInsets.all(10)
+                      ),
+                      child: Text('Facebook',style: TextStyle(fontSize: 20,color: Colors.white),),
+                    ),
                   ),
-                ),
-
                 ],
-              )
-
+              ),
             ],
           ),
         ),
